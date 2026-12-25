@@ -11,7 +11,7 @@ from io import BytesIO
 
 st.set_page_config(
     page_title="Diabetic Retinopathy AI",
-    page_icon="👁️",
+    page_icon="",
     layout="wide"
 )
 
@@ -64,7 +64,7 @@ left_col, right_col = st.columns(
 
 with left_col:
 
-    st.subheader("📷 Retinal Image")
+    st.subheader(" Retinal Image")
 
     uploaded_file = st.file_uploader(
         "Upload retinal fundus image",
@@ -125,7 +125,7 @@ with left_col:
 
             # Analyze button
             analyze = st.button(
-                "🔍 Analyze Image",
+                " Analyze Image",
                 type="primary",
                 use_container_width=True
             )
@@ -230,7 +230,7 @@ with left_col:
 
 with right_col:
 
-    st.subheader("📊 Analysis Statistics")
+    st.subheader(" Analysis Statistics")
 
     result = st.session_state.get("result")
 
